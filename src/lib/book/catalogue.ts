@@ -90,6 +90,11 @@ export const components: Entry[] = [
 		tagline: 'A number you step with two chevrons or type; the digits roll to the new value.'
 	},
 	{
+		name: 'password-input',
+		title: 'Password input',
+		tagline: 'A password field with an eye to see what you typed, and a line when Caps Lock is on.'
+	},
+	{
 		name: 'rating',
 		title: 'Rating',
 		tagline: 'A score in copper stars: hover to preview, half stars, and the fill sweeps along the row.'

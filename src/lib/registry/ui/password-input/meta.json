@@ -1,0 +1,11 @@
+{
+	"title": "Password input",
+	"description": "A password field with an eye to see it. PasswordInput is the well, drawn as the stock Input (32px, the ring on focus, the destructive ring when the field is invalid), and owns `visible` and `capsLock` (both bindable). PasswordInputInput is the field: type password until shown, then text with autocapitalize, autocorrect and spellcheck off; autocomplete passes through (current-password, new-password); Edge's own reveal eye is hidden; without an aria-invalid of yours, the browser's validation rings it once it was left wrong. PasswordInputToggle is a quiet 28px button at the end of the well (44 by 38px to touch, never over the field), a toggle with aria-pressed and one name in both states; the eye turns into the struck eye with the Swap's blur, and a press keeps focus and the caret or selection in the field. PasswordInputCapsLock is a line under the well (`for` the field's id) that says Caps Lock is on while you type in that field, announced through a live region.",
+	"dependencies": [
+		"@lucide/svelte"
+	],
+	"registryDependencies": [
+		"motion",
+		"swap"
+	]
+}
